@@ -15,8 +15,7 @@
 6. Setup Heroku app and automated deployment
 7. Install linters and prettier
 8. Setup Dockerfile
-
-Setup GitHub Action
+9. Setup GitHub Action
 
 Setup Heroku.yml manifest
 
