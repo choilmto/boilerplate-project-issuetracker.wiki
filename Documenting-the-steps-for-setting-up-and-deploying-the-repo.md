@@ -16,8 +16,7 @@
 7. Install linters and prettier
 8. Setup Dockerfile
 9. Setup GitHub Action
-
-Setup Heroku.yml manifest
+10. Setup Heroku.yml manifest
 
 Migrate to TypeScript
 
