@@ -14,16 +14,16 @@
   * setup `.gitignore`
 6. Setup Heroku app and automated deployment
 
+Install linters
+
+Setup Prettier
+
 Setup GitHub Action
 
 Setup Dockerfile
 
 Setup Heroku.yml manifest
 
-Install linters
-
 Migrate to TypeScript
-
-Setup Prettier
 
 Setup logger
