@@ -13,10 +13,7 @@
   * run `heroku local`
   * setup `.gitignore`
 6. Setup Heroku app and automated deployment
-
-Install linters
-
-Setup Prettier
+7. Install linters and prettier
 
 Setup GitHub Action
 
