@@ -12,3 +12,11 @@
   * run `npm install`
   * run `heroku local`
   * setup `.gitignore`
+6. Setup Heroku app and automated deployment
+Setup GitHub Action
+Setup Dockerfile
+Setup Heroku.yml manifest
+Install linters
+Migrate to TypeScript
+Setup Prettier
+Setup logger
