@@ -18,7 +18,5 @@
 9. Setup GitHub Action
 10. Setup Heroku.yml manifest
 11. Migrate to TypeScript
-
-Set up in-memory server for developing
-
-Setup logger
+12. Set up in-memory server for developing
+13. Setup logger
